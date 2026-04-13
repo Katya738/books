@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Книги</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="grid-container">
+
+        <header class="header">
+            <h1> КНИГИ </h1>
+            <p>Самые честные в мире!</p>
+        </header>
+
+        <nav class="sidebar">
+            <h3>Меню</h3>
+            <ul>
+                <li><a href="#home"> Главная</a></li>
+                <li><a href="#about">О жанрах</a></li>
+                <li><a href="#contact"> Контакты</a></li>
+            </ul>
+        </nav>
+
+        <main class="main-content">
+            <section id="home" class="hero">
+                <h2>Привет, я книга!</h2>
+                <p>Пыльные страницы, интересный текст и красивая обложка! </p>
+                <div class="hero-img"></div>
+            </section>
+
+            <section id="about" class="about">
+                <h2>О жанрах</h2>
+                <div class="about-grid">
+                    <div class="about-text">
+                        <p>Классические.</p>
+                        <p>Фантастика.</p>
+                        <p>Психология.</p>
+                    </div>
+                </div>
+            </section>
+            <section id="contact" class="contact">
+                <h2>Хотите почитать?</h2>
+                <div class="contact-wrapper">
+                    <div class="contact-text">
+                        <p>Заполните форму, и мы расскажем вам всё о книгах, поможем выбрать жанр и любимого автора!</p>
+                        <div class="contact-info">
+                            <p>+7 (999) 123-45-67</p>
+                            <p>book@bk.ru</p>
+                            <p>@janr</p>
+                        </div>
+                    </div>
+                    <form class="contact-form">
+                        <input type="text" placeholder="Ваше имя" required>
+                        <input type="email" placeholder="Email" required>
+                        <textarea placeholder="Ваш вопрос о книгах" rows="4"></textarea>
+                        <button type="submit" class="btn">Отправить</button>
+                    </form>
+                </div>
+            </section>
+        </main>
+
+        <footer class="footer">
+            <p>© 2026</p>
+            <p>Сайт создан с для всех поклонников книг</p>
+        </footer>
+    </div>
+</body>
+</html>
